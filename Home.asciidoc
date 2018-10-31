@@ -1,2 +1,13 @@
 Welcome to the Hello_world wiki!>
-I dunno
+
+DB sites for team project
+http://www.k-auction.com/Consign/Guide.aspx[kyung-mae]
+
+* Create table
+* Think about N Forms
+
+. Use sourcetree program
+. Commit-push-then it is done
+----
+Never underestimate the power of ignorance.
+----
